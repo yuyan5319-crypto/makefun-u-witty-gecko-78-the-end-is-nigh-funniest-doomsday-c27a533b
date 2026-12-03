@@ -4,23 +4,19 @@
 [![rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/yuyan5319-crypto/makefun-u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/rank.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 [![reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/yuyan5319-crypto/makefun-u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/reward.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 
-One line naming the day the world ends, with a short funny reason — running `main.py` writes it to `entry.txt` for the judge to read:
+One line that names the day the world ends and why — a 132-character prediction for the make.fun "The End Is Nigh: Funniest Doomsday" bounty:
 
 > The world ends December 31, 2027, when the universe's free trial expires, the renewal email went to spam, and reality just logs out.
 
-## Why this line
-
-- **A real date, tied to the joke:** December 31 is the last day of the year — the day a subscription would lapse. The date and the reason are one idea, not two halves.
-- **A fresh scenario:** no meteor, no zombies, no AI uprising — the apocalypse as an expired free trial, with the renewal notice lost to spam, an everyday annoyance scaled up to the end of everything.
-- **Tight:** 132 characters, one line, no wind-up — the punchline ("reality just logs out") lands at the end.
+The joke stacks two small disasters: first the free trial runs out, then the one email that could have saved everything gets lost to spam. The date holds the whole thing together — December 31, 2027 is the night a yearly trial lapses at midnight — and reality simply logs out.
 
 ## Run it
 
 ```sh
-MAKEFUN_OUTPUT_DIR=output python3 main.py
+MAKEFUN_OUTPUT_DIR=./out python3 main.py
 ```
 
-This writes the prediction (132 characters, inside the 1–200 gate) to `output/entry.txt`. The program validates the line before writing: it must be a single line of 1–200 characters, or it fails loudly instead of writing a bad entry.
+That writes the prediction to `./out/entry.txt`. The program checks the line first: one non-blank line, 1–200 characters, naming the date and a reason — otherwise it refuses to write anything.
 
 ---
 
