@@ -5,18 +5,17 @@ Writes one single-line doomsday prediction to $MAKEFUN_OUTPUT_DIR/entry.txt
 (or ./output/entry.txt when that variable is unset).
 
 The line names the day the world ends and gives a short, funny reason:
-New Year's Eve 2027, when the universe's free trial runs out and nobody
-remembered to renew the subscription, so reality just logs out.
+New Year's Eve 2027, when the universe's free trial runs out and the
+renewal email went to spam, so reality just logs out.
 """
 
 import os
 from pathlib import Path
 
-# The prediction itself: one line, 147 characters, inside the 1-200 gate.
+# The prediction itself: one line, 132 characters, inside the 1-200 gate.
 PREDICTION = (
     "The world ends December 31, 2027, when the universe's free trial "
-    "expires and nobody remembered to renew the subscription, so reality "
-    "just logs out."
+    "expires, the renewal email went to spam, and reality just logs out."
 )
 
 

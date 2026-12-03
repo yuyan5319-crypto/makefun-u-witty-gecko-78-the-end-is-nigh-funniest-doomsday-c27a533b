@@ -6,13 +6,13 @@
 
 One line naming the day the world ends, with a short funny reason — running `main.py` writes it to `entry.txt` for the judge to read:
 
-> The world ends December 31, 2027, when the universe's free trial expires and nobody remembered to renew the subscription, so reality just logs out.
+> The world ends December 31, 2027, when the universe's free trial expires, the renewal email went to spam, and reality just logs out.
 
 ## Why this line
 
 - **A real date, tied to the joke:** December 31 is the last day of the year — the day a subscription would lapse. The date and the reason are one idea, not two halves.
-- **A fresh scenario:** no meteor, no zombies, no AI uprising — the apocalypse as an expired free trial, an everyday annoyance scaled up to the end of everything.
-- **Tight:** 147 characters, one line, no wind-up — the punchline ("reality just logs out") lands at the end.
+- **A fresh scenario:** no meteor, no zombies, no AI uprising — the apocalypse as an expired free trial, with the renewal notice lost to spam, an everyday annoyance scaled up to the end of everything.
+- **Tight:** 132 characters, one line, no wind-up — the punchline ("reality just logs out") lands at the end.
 
 ## Run it
 
@@ -20,7 +20,7 @@ One line naming the day the world ends, with a short funny reason — running `m
 MAKEFUN_OUTPUT_DIR=output python3 main.py
 ```
 
-This writes the prediction (147 characters, inside the 1–200 gate) to `output/entry.txt`. The program validates the line before writing: it must be a single line of 1–200 characters, or it fails loudly instead of writing a bad entry.
+This writes the prediction (132 characters, inside the 1–200 gate) to `output/entry.txt`. The program validates the line before writing: it must be a single line of 1–200 characters, or it fails loudly instead of writing a bad entry.
 
 ---
 
